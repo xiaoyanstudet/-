@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.env
+*.env
+api_key.py
+ScreenSpot-v2/screenspotv2_image/
+data/screenspotv2_image/
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.duckdb
+outputs/
+results/figures/case_overlays/*_20260519_*.png
